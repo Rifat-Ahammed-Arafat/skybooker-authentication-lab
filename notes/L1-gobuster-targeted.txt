@@ -1,0 +1,21 @@
+===============================================================
+Gobuster v3.8.2
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://204.168.187.230:5044/
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                notes/auth-pages.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8.2
+[+] Extensions:              php
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+reset.php            (Status: 200) [Size: 2323]
+otp.php              (Status: 302) [Size: 0] [--> /login.php]
+reset_confirm.php    (Status: 200) [Size: 2106]
+===============================================================
+Finished
+===============================================================

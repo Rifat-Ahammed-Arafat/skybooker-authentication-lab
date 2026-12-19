@@ -1,0 +1,15 @@
+mira
+admin
+administrator
+staff
+support
+ops
+manager
+operator
+helpdesk
+sysadmin
+root
+agent
+supervisor
+test
+demo

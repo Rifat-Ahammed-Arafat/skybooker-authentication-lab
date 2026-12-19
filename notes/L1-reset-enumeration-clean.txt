@@ -1,0 +1,5 @@
+=== REAL USER: mira ===
+A password-reset link has been emailed to m***@sky.example.
+
+=== FAKE USER: abcd1234xyz ===
+If that account exists, a password-reset link has been emailed.

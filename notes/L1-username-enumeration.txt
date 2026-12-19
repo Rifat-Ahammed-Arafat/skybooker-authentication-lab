@@ -1,0 +1,15 @@
+mira -> FOUND: A password-reset link has been emailed to m***@sky.example.
+admin -> generic response
+administrator -> generic response
+staff -> generic response
+support -> generic response
+ops -> FOUND: A password-reset link has been emailed to o***@skybooker.example.
+manager -> generic response
+operator -> generic response
+helpdesk -> generic response
+sysadmin -> generic response
+root -> generic response
+agent -> generic response
+supervisor -> generic response
+test -> generic response
+demo -> generic response

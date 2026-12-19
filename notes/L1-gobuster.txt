@@ -1,0 +1,32 @@
+===============================================================
+Gobuster v3.8.2
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://204.168.187.230:5044/
+[+] Method:                  GET
+[+] Threads:                 20
+[+] Wordlist:                /usr/share/wordlists/dirb/common.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8.2
+[+] Extensions:              php
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+.htaccess            (Status: 403) [Size: 322]
+.hta.php             (Status: 403) [Size: 322]
+.hta                 (Status: 403) [Size: 322]
+.htaccess.php        (Status: 403) [Size: 322]
+.htpasswd.php        (Status: 403) [Size: 322]
+.htpasswd            (Status: 403) [Size: 322]
+account.php          (Status: 302) [Size: 0] [--> /login.php]
+inc.php              (Status: 200) [Size: 0]
+index.php            (Status: 200) [Size: 7229]
+index.php            (Status: 200) [Size: 7229]
+login.php            (Status: 200) [Size: 2574]
+logout.php           (Status: 302) [Size: 0] [--> /]
+server-status        (Status: 403) [Size: 322]
+staff.php            (Status: 403) [Size: 1832]
+===============================================================
+Finished
+===============================================================

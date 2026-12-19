@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Date: Thu, 10 Dec 2026 17:47:38 GMT
+Server: Apache/2.4.69 (Debian)
+X-Powered-By: PHP/8.2.35
+Set-Cookie: PHPSESSID=<redacted>; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Vary: Accept-Encoding
+Content-Length: 7229
+Content-Type: text/html; charset=UTF-8
+
+[HTML body omitted in this cleaned copy. The original note contains the full home page HTML returned with these headers.]

@@ -1,0 +1,15 @@
+reset
+reset_confirm
+otp
+forgot
+forgot_password
+password_reset
+verify
+verification
+2fa
+two_factor
+admin
+dashboard
+profile
+register
+signup
